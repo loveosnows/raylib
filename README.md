@@ -8,7 +8,7 @@ The goal of this project is to map out application keyboard shortcuts onto a vir
 
 ![Imgur](http://waldobronchart.github.io/specification/content/images/overview.gif)
 
-# specification
+# markedly
 
 This project is directly hosted on github from the **master** branch. All changes to this branch are live.
 
