@@ -1,14 +1,14 @@
-ShortcutMapper
+specification
 ==================
 
 This is a keyboard shortcuts visualiser hosted here on Github:
-http://waldobronchart.github.io/ShortcutMapper/
+http://waldobronchart.github.io/specification/
 
 The goal of this project is to map out application keyboard shortcuts onto a virtual keyboard, making it easy to find and learn new shortcuts. The shortcut data is scraped from online documentation to reduce error and to keep the data easy to update with newer versions.
 
-![Imgur](http://waldobronchart.github.io/ShortcutMapper/content/images/overview.gif)
+![Imgur](http://waldobronchart.github.io/specification/content/images/overview.gif)
 
-# Overview
+# specification
 
 This project is directly hosted on github from the **master** branch. All changes to this branch are live.
 
@@ -53,10 +53,10 @@ sudo easy_install pip
 # Install virtualenv
 pip install virtualenv
 
-# Create a virtual environment in ShortcutMapper/_venv directory
+# Create a virtual environment in specification/_venv directory
 # For Windows, look here for instructions: 
 # http://virtualenv.readthedocs.io/en/latest/userguide/#usage
-cd ShortcutMapper/
+cd specification/
 virtualenv -p /usr/bin/python3 _venv
 
 # Activate environment
@@ -197,19 +197,19 @@ Make sure to run all tests in the `/tests` folder to ensure all keycodes are val
 Please make sure to read the "Adding shortcuts for a new Application" section above.
 It is good practice to keep your commits small and structured so it's easy to review.
 
-First I find a raw source and write a scraper script to generate the intermediate file (Example: https://github.com/waldobronchart/ShortcutMapper/commit/76f7b2f6c895bebebd5a5948c3bc759ac7779189)
+First I find a raw source and write a scraper script to generate the intermediate file (Example: https://github.com/waldobronchart/specification/commit/76f7b2f6c895bebebd5a5948c3bc759ac7779189)
 -  sources/thefoundry-nuke/raw/nuke_8.0_user_guide_hotkeys.html
 -  sources/thefoundry-nuke/raw_to_intermediate_nuke8.py
 
-Generate the intermediate file with the `raw_to_intermediate` script (Example: https://github.com/waldobronchart/ShortcutMapper/commit/f1db1aa3268e0a82b5394d7e1c26335153872cb5)
+Generate the intermediate file with the `raw_to_intermediate` script (Example: https://github.com/waldobronchart/specification/commit/f1db1aa3268e0a82b5394d7e1c26335153872cb5)
 - sources/thefoundry-nuke/intermediate/thefoundry_nuke_8.0.json
 
-Make some needed hand edits to the intermediate files, like better grouping in contexts and fixing some long names. It's good to have the original untouched one in first, so that you can track your changes more easily (Example: https://github.com/waldobronchart/ShortcutMapper/commit/767556431a983481abd7cc0a30f1878cceef5fe9)
+Make some needed hand edits to the intermediate files, like better grouping in contexts and fixing some long names. It's good to have the original untouched one in first, so that you can track your changes more easily (Example: https://github.com/waldobronchart/specification/commit/767556431a983481abd7cc0a30f1878cceef5fe9)
 - sources/thefoundry-nuke/intermediate/thefoundry_nuke_8.0.json
 
 Keep re-generating the app content (with `/utils/export_intermediate_data`) until you're happy with the changes. Note to fix the warnings during the export process.
 
-When you're happy with all the changes, commit the generated data (Example: https://github.com/waldobronchart/ShortcutMapper/commit/5533cdf94e9cab5564b9a946f528638cea6420f3)
+When you're happy with all the changes, commit the generated data (Example: https://github.com/waldobronchart/specification/commit/5533cdf94e9cab5564b9a946f528638cea6420f3)
 - content/generated/apps.js (app was added here)
 - content/generated/the-foundry-nuke_8.0_mac.json
 - content/generated/the-foundry-nuke_8.0_windows.json
